@@ -1,4 +1,14 @@
 {
+  "connections": [
+    {
+      "name": "aemconnection",
+      "protocol": "aem",
+      "uri": "https://author-p160157-e1740857.adobeaemcloud.com"
+    }
+  ],
+  "mappings": [
+    "https://main--eds-new-editor--newname-15.aem.page//:/"
+  ],
   "public": {
     "default": {
       "commerce-core-endpoint": "https://www.aemshop.net/graphql",
